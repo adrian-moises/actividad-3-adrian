@@ -6,6 +6,7 @@
     "crypto": "^1.0.1",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.7.4",
     "node-fetch": "^3.3.2",
@@ -13,5 +14,25 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
-  }
+  },
+  "name": "examen",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adrian-moises/actividad-3-adrian.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/adrian-moises/actividad-3-adrian/issues"
+  },
+  "homepage": "https://github.com/adrian-moises/actividad-3-adrian#readme",
+  "description": ""
 }
